@@ -1,5 +1,37 @@
 Bellcore-nodeを用いたinsightエクスプローラの構築方法について。
 
-1.npm/nodeのインストール(Version 4とVersion 6での動作を確認済み)
+1.npm/nodeのインストール(node v4とv6での動作を確認済み、多分v4以降であれば動く)
 ```
+git clone https://github.com/creationix/nvm.git ~/.nvm
+. ~/.nvm/nvm.sh
+nvm install v6
 ```
+
+2.Bellcore-nodeのインストール
+Bellcore-node関連のライブラリは全てnpmパッケージ化済み。`-g`オプションは忘れずに。
+```
+npm install -g bellcore-node
+```
+
+3.ワーキングディレクトリ(`mynode`)の作成
+別に`mynode`以外の名前でも良い。
+```
+bellcore-node create mynode
+cd mynode
+```
+
+4.insight-api/uiのインストール
+```
+bellcore-node install insight-api-bellcoin
+bellcore-node insight insight-ui-bellcoin
+```
+
+5.起動/Bellcore-nodeの同期
+```
+bellcore-node start
+```
+
+5は`nohup`等使ってバックグラウンド化してもいいけど、いずれログが半端なくディスク容量を食っていくのでオススメしない。
+何かいい方法があればそれを用いた方がいい。
+もしくは`docker`を使うか。
+`docker`に関しては[こちら](https://github.com/bellcoin-electrum/docker-bellcoin-insight)
