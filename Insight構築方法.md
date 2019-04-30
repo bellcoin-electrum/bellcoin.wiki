@@ -29,7 +29,7 @@ cd mynode
 4.insight-api/uiのインストール
 ```
 bellcore-node install insight-api-bellcoin
-bellcore-node insight insight-ui-bellcoin
+bellcore-node install insight-ui-bellcoin
 ```
 
 
