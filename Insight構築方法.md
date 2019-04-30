@@ -8,6 +8,7 @@ nvm install v6
 ```
 
 2.Bellcore-nodeのインストール
+
 Bellcore-node関連のライブラリは全てnpmパッケージ化済み。`-g`オプションは忘れずに。
 ```
 npm install -g bellcore-node
