@@ -34,7 +34,8 @@ bellcore-node start
 5は`nohup`等使ってバックグラウンド化してもいいけど、いずれログが半端なくディスク容量を食っていくのでオススメしない。
 何かいい方法があればそれを用いた方がいい。
 もしくは`docker`を使うか。
-`docker`に関しては[こちら](https://github.com/bellcoin-electrum/docker-bellcoin-insight)
+`docker`に関してはおそらく[これ](https://github.com/vips-wallet/docker-vipstarcoin-explorer)を参考に改変すれば使えるはず。主は`docker`には疎いのでそこらへんは各個人で。
+軽く見た感じ、このdocker使うとapiのprefixが`insight-api-bellcoin`から`api`に変わってるみたいなので、リバースプロキシ使用の際はご注意を。
 
 6.起動の確認
 何も指定しない場合、insight-uiは`localhost:3001/insight`に公開され、apiは`localhost:3001/insight-api-bellcoin`に公開されるのでアクセスしてちゃんと使えるか確認。
