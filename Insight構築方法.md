@@ -35,3 +35,9 @@ bellcore-node start
 何かいい方法があればそれを用いた方がいい。
 もしくは`docker`を使うか。
 `docker`に関しては[こちら](https://github.com/bellcoin-electrum/docker-bellcoin-insight)
+
+6.起動の確認
+何も指定しない場合、insight-uiは`localhost:3001/insight`に公開され、apiは`localhost:3001/insight-api-bellcoin`に公開されるのでアクセスしてちゃんと使えるか確認。
+
+7.リバースプロキシとSSL対応
+これに関しては各自で調べてください。
