@@ -42,3 +42,18 @@ bellcore-node start
 7.リバースプロキシとSSL対応
 これに関しては各自で調べてください。
 [ここ](https://yoshuki43.github.io/blog/2018/04/02/k-nomp-nginx-https/)がわかりやすい。
+ちなみに主は設定ファイルは以下のようにした。
+```
+server {
+    listen 80;
+    server_name your.domain.com;
+    location / {
+        proxy_pass http://localhost:3001/insight;
+        proxy_redirect off;
+
+    location /api {
+        proxy_pass http://localhost:3001/insight-api-bellcoin;
+        proxy_redirect off;
+    }
+}
+```
